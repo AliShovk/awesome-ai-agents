@@ -13,6 +13,26 @@
 - [Автоматизация и no-code](#автоматизация-и-no-code)
 - [Текстовые AI](#текстовые-ai)
 - [Мульти-агентные системы](#мульти-агентные-системы)
+- [Гайды по AI-инструментам](#гайды-по-ai-инструментам)
+
+---
+
+## Гайды по AI-инструментам
+
+Подробные русскоязычные гайды на [qantcore.space/guides/](https://qantcore.space/guides/):
+
+| Гайд | Тема |
+|------|------|
+| 🛡️ [Безопасность AI-агентов](https://qantcore.space/guide/ai-data-privacy/) | Защита данных, локальные модели, шифрование, GDPR |
+| 🎨 [Нейросети для дизайна 2026](https://qantcore.space/guide/ai-neuro-design/) | Figma AI, Adobe Firefly, Galileo AI, Magician |
+| 📊 [AI-агенты в Excel и Google Sheets](https://qantcore.space/guide/excel-ai-agent/) | Copilot, Python, AI-формулы, авто-дашборды |
+| 🖊️ [Cursor AI: полный гайд](https://qantcore.space/guide/cursor-ai-guide/) | .cursorrules, агентный режим, Claude 4 и GPT-5 |
+| 🎵 [Suno AI и Udio: музыка нейросетями](https://qantcore.space/guide/suno-music-ai/) | Генерация песен, промпты, коммерческое использование |
+| 🔍 [Perplexity и Deep Research](https://qantcore.space/guide/perplexity-deep-search/) | AI-поисковики: сравнение, настройка, API |
+| 🏗️ [AI-конструкторы сайтов](https://qantcore.space/guide/ai-website-builder/) | v0, Bolt.new, Lovable, Cursor + Tailwind |
+| ⚖️ [AI для юристов](https://qantcore.space/guide/ai-legal-documents/) | Анализ договоров, due diligence, LegalTech |
+| 📧 [AI для email-маркетинга](https://qantcore.space/guide/ai-email-automation/) | Авто-рассылки, сегментация, предиктивная аналитика |
+| 🦙 [Llama 3: локальный AI-агент](https://qantcore.space/guide/llama-3-local-agent/) | Ollama, llama.cpp, Open WebUI, function calling |
 
 ---
 
